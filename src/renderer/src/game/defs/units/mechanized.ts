@@ -1,0 +1,40 @@
+import type { UnitDef } from './types'
+
+export const MECH: Record<string, UnitDef> = {
+  MECH_BTR: {
+    key: 'MECH_BTR',
+    name: 'BTR/IFV',
+    domain: 'MECH',
+    maxHp: 30,
+    atk: 3,
+    range: 3,
+    move: 4,
+    cost: 26,
+    accuracy: 'ALWAYS_HIT',
+    icon: 'icon_ifv',
+  },
+  MECH_MBT: {
+    key: 'MECH_MBT',
+    name: 'MBT (Tanque)',
+    domain: 'MECH',
+    maxHp: 40,
+    atk: 4,
+    range: 4,
+    move: 3,
+    cost: 40,
+    accuracy: 'ALWAYS_HIT',
+    icon: 'icon_mbt',
+  },
+  MECH_ARTY: {
+    key: 'MECH_ARTY',
+    name: 'Artilharia',
+    domain: 'MECH',
+    maxHp: 26,
+    atk: 4,
+    range: 6,
+    move: 2,
+    cost: 34,
+    accuracy: 'ALWAYS_HIT',
+    icon: 'icon_arty',
+  },
+}

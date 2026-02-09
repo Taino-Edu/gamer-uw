@@ -1,0 +1,20 @@
+appId: com.taino.warr
+productName: WARR
+
+directories:
+  buildResources: build
+
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+
+asarUnpack:
+  - resources/**
+
+win:
+  executableName: WARR
+
+nsis:
+  artifactName: '${name}-${version}-setup.${ext}'
+  createDesktopShortcut: always

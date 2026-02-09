@@ -1,0 +1,41 @@
+node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+# === Node / JS ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# === Builds / outputs (Electron/Vite/TS) ===
+dist/
+dist-*/
+out/
+build/
+release/
+*.map
+
+# === Vite ===
+.vite/
+
+# === Electron builder ===
+*.exe
+*.dmg
+*.AppImage
+*.snap
+*.msi
+*.blockmap
+__installer__/
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# === Env / secrets ===
+.env
+.env.* 
